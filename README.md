@@ -13,3 +13,7 @@ Useful courses may include:
 - Penetration Testing
 - Quality assurance
 
+Currently being worked on:
+- Browser Window
+- Page generation
+- Basic Browser tab manipulation and navigation functionality
